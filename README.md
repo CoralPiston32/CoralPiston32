@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good morning, I'm CoralPiston32 🧠
 
-<!--
-**CoralPiston32/CoralPiston32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Here for the commits. Software developer.
 
-Here are some ideas to get you started:
+- `Go & Docker`
+- `C#`
+- `JavaScript & React`
+- `TypeScript & Next.js`
+- `SQL & PostgreSQL`
+- `C++`
+- 🌱 Learning Romanian and Russian
+- 🔭 Currently building a weekend experiment
+- ⚡ Enjoys guitar and violin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Have a good one!_
